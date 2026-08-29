@@ -1,0 +1,20 @@
+{
+  "name": "riskshield-ai",
+  "version": "1.0.0",
+  "description": "AI Risk & Security Intelligence Engine for Fintech",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:ml": "cd ml-service && uvicorn app.main:app --reload --port 8000",
+    "install:all": "npm install --prefix frontend && npm install --prefix backend && cd ml-service && pip install -r requirements.txt",
+    "install:frontend": "npm install --prefix frontend",
+    "install:backend": "npm install --prefix backend",
+    "install:ml": "cd ml-service && pip install -r requirements.txt",
+    "test:backend": "cd backend && npm test",
+    "test:frontend": "cd frontend && npm test",
+    "test:ml": "cd ml-service && pytest"
+  },
+  "keywords": ["fintech", "risk-management", "fraud-detection", "ai"],
+  "license": "MIT"
+}
