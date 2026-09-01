@@ -2,7 +2,8 @@ const dotenv = require('dotenv');
 const joi = require('joi');
 const path = require('path');
 
-// Load environment variables from the root .env
+// Load environment variables from backend/.env and root .env
+dotenv.config({ path: path.join(__dirname, '../../.env') });
 dotenv.config({ path: path.join(__dirname, '../../../.env') });
 
 const envVarsSchema = joi.object({
