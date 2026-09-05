@@ -25,6 +25,8 @@ if (error) {
   throw new Error(`Config validation error: ${error.message}`);
 }
 
+process.env.NODE_ENV = envVars.NODE_ENV;
+
 module.exports = {
   env: envVars.NODE_ENV,
   port: envVars.PORT,

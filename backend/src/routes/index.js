@@ -6,6 +6,7 @@ const incidentRoutes = require('./incidents');
 const auditRoutes = require('./audit');
 const dashboardRoutes = require('./dashboard');
 const simulatorRoutes = require('./simulator');
+const razorpayRoutes = require('./razorpay');
 
 const router = express.Router();
 
@@ -19,5 +20,6 @@ router.use('/api/incidents', incidentRoutes);
 router.use('/api/audit', auditRoutes);
 router.use('/api/dashboard', dashboardRoutes);
 router.use('/api/simulator', simulatorRoutes);
+router.use('/api/razorpay', razorpayRoutes);
 
 module.exports = router;
