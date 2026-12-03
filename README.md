@@ -1,6 +1,7 @@
 # RiskShield AI — Security & Risk Intelligence Engine
 
 > **Author**: Priyanshu Kumar Yadav  
+> **Signature**: pky
 > **Repository**: [Priyanshukyadav/RiskShield.AI](https://github.com/Priyanshukyadav/RiskShield.AI)  
 > **Status**: Complete, Verified & Production Ready  
 
